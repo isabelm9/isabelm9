@@ -23,7 +23,7 @@ I build machine learning models, forecasting infrastructure, and agentic workflo
 
 #### ⚡ Currently Building
 - 🤖 **Personal AI Agents:** Developing automated agents using Claude to manage academic coursework deadlines and half/full marathon training blocks.
-- 🎓 **Leadership & Teaching:** Social Officer for Cornell's **Association of Computer Science Undergrads (ACSU)**, **Ithaca Math Circle** tutor, and former **Girls Who Code** Teaching Assistant.
+- 🎓 **Leadership & Teaching:** Former Social Officer for Cornell's **Association of Computer Science Undergrads (ACSU)**, **Ithaca Math Circle** tutor, and former **Girls Who Code** Teaching Assistant.
 
 #### 📫 Connect
 - **LinkedIn:** [linkedin.com/in/isabel-amalia-maida-a174a718](https://www.linkedin.com/in/isabel-amalia-maida-a174a718/)
