@@ -9,8 +9,8 @@ I build machine learning models, forecasting infrastructure, and agentic workflo
 #### 🚀 Experience & Technical Highlights
 - **Data & AI Summer Intern @ JPMorgan Chase** *(Firmwide Economic Scenarios Analysis COE, Summer 2026)*  
   Developed and benchmarked **time-series foundation models** to forecast ~50 macroeconomic variables, delivering a **~40% improvement in forecasting performance** and engineering a local API/model-serving platform to accelerate team experimentation.
-- **Data Science Summer Fellow @ JPMorgan Chase** *(JPMorgan Chase Institute, Summer 2025)*  
-  Conducted quantitative analysis on NYC's housing affordability crisis, building predictive models to identify gentrification drivers and researching time-series foundation model architectures.
+- **Data Science Summer Fellow @ JPMorgan Chase** *(Firmwide Economic Scenarios Analysis COE, Summer 2025)*  
+  Worked with the JPMorgan Chase Institute to conduct quantitative analysis on NYC's housing affordability crisis, building predictive models to identify gentrification drivers and researching time-series foundation model architectures.
 - **CSX Operations & Transformation Intern @ Infor** *(Summer 2025)*  
   Engineered an **XGBoost classifier** on historical sales pipeline data to predict deal outcomes, improving forecasting accuracy by **~15%**.
 - **Research Assistant @ Gender and Security Sector Lab** *(2024–2026)*  
